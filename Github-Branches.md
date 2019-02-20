@@ -16,7 +16,7 @@ Om effectief te wisselen van branch:
 
 Makkelijker is om deze twee tot één commando samen te nemen:
 
-`git checkout -b branchnaam`
+`$ git checkout -b branchnaam`
 
 ## Op de branch werken
 Zoals gewoonlijk: _pulls_, _adds_, _commits_ en _pushes_.
@@ -24,6 +24,6 @@ Zoals gewoonlijk: _pulls_, _adds_, _commits_ en _pushes_.
 ## De branch mergen
 Om de branch terug in de master te mergen:
 * Laatste commits doen
-* `git checkout master`
-* `git merge branchnaam`
+* `$ git checkout master`
+* `$ git merge branchnaam`
 * Pushen naar de remote repository

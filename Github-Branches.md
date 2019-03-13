@@ -25,5 +25,6 @@ Zoals gewoonlijk: _pulls_, _adds_, _commits_ en _pushes_.
 Om de branch terug in de master te mergen:
 * Laatste commits doen
 * `$ git checkout master`
+* `$ git pull`
 * `$ git merge branchnaam`
 * Pushen naar de remote repository

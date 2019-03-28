@@ -8,7 +8,7 @@ To create a new branch (_branchname_):
 
 `$ git branch branchname`
 
-De branch _branchnaam_ is nu gecreëerd, maar we zitten er nog niet op te werken.
+The branch _branchnaam_ is now created, but we are not yet working in it.
 
 To switch to the branch on which you want to work:
 

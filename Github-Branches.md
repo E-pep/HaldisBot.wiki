@@ -19,7 +19,7 @@ Or execute the commands above at once:
 `$ git checkout -b branchname`
 
 ## Working on a branch
-As usual: _pulls_, _adds_, _commits_ en _pushes_.
+As usual: _pulls_, _adds_, _commits_ and _pushes_.
 
 ## Merging a branch 
 To merge back with master:
